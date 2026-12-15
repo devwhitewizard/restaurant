@@ -1,0 +1,1339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KKC8EM79WJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KKC8EM79WJ');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="Malava Hotel & Bakery — Eldoret's finest dining. Open 24 hours. Kenyan cuisine, fresh bakery, dine-in, takeaway & delivery.">
+<title>Malava Hotel & Bakery — Eldoret</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cinzel:wght@400;500;600&family=Poppins:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo">Malava's</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- WHATSAPP FLOAT -->
+<div class="wa-float">
+  <div class="wa-tooltip">Reserve via WhatsApp</div>
+  <a class="wa-btn" href="https://wa.me/254718686770?text=Hello%20Maggie's%20Hotel%20%26%20Bakery%2C%20I%20would%20like%20to%20make%20a%20reservation." target="_blank" rel="noopener" aria-label="WhatsApp">&#x1F4AC;</a>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mob" id="mob">
+  <button class="mob-x" id="mobX">&#x00D7;</button>
+  <a href="#about" onclick="closeMob()">About</a>
+  <a href="#menu" onclick="closeMob()">Menu</a>
+  <a href="#bakery" onclick="closeMob()">Bakery</a>
+  <a href="#gallery" onclick="closeMob()">Gallery</a>
+  <a href="#testimonials" onclick="closeMob()">Reviews</a>
+  <a href="#reserve" onclick="closeMob()">Reserve</a>
+  <a href="#location" onclick="closeMob()">Location</a>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="nav">
+  <a href="#" class="nav-logo">
+    <span class="nav-logo-name">Malava's Hotel &amp; Bakery</span>
+    <span class="nav-logo-sub">Eldoret, Kenya &nbsp;·&nbsp; Open 24 Hours</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#bakery">Bakery</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#location">Location</a></li>
+  </ul>
+  <button class="nav-cta" onclick="openBooking()">Reserve a Table</button>
+  <button class="ham" id="ham" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- ═══════ HERO ═══════ -->
+<section class="hero" id="top">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-tex"></div>
+  <div class="hero-vig"></div>
+  <div class="hero-frame"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Eldoret's Finest · Open 24 Hours</div>
+    <h1 class="hero-title">
+      <em>Taste the warmth</em>
+      <strong>of Malava's</strong>
+    </h1>
+    <div class="hero-divider">
+      <div class="h-line"></div><div class="h-diamond"></div><div class="h-line"></div>
+    </div>
+    <p class="hero-sub">Authentic Kenyan cuisine, freshly baked goods &amp; warm hospitality on Oginga Odinga Street — any hour of the day or night.</p>
+    <div class="hero-btns">
+      <button class="btn btn-gold btn-lg" onclick="openBooking()">Reserve a Table</button>
+      <a href="#menu" class="btn btn-outline-w btn-lg">Explore Menu</a>
+    </div>
+    <div class="hero-badges">
+      <div class="h-badge"><div class="open-dot"></div>Open Right Now</div>
+      <div class="h-badge" style="border-color:rgba(200,155,60,.4);background:rgba(200,155,60,.1);">&#9733; 3.9 &nbsp;·&nbsp; 1,273 Reviews</div>
+      <div class="h-badge" style="border-color:rgba(245,239,230,.12);background:transparent;color:rgba(245,239,230,.45);">&#128205; Ksh 50 – 500</div>
+    </div>
+  </div>
+  <div class="hero-scroll"><div class="scroll-m"><div class="scroll-w"></div></div><span>Scroll</span></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq" aria-hidden="true">
+  <div class="mq-inner">
+    <span class="mq-item">Fresh Daily Bakes</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Dine-In &amp; Takeaway</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Open 24 Hours</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Delivery Available</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Oginga Odinga Street, Eldoret</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Ksh 50 – 500 Per Person</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Call 0725 894 394</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">WhatsApp 0718 686 770</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Fresh Daily Bakes</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Dine-In &amp; Takeaway</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Open 24 Hours</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Delivery Available</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Oginga Odinga Street, Eldoret</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Ksh 50 – 500 Per Person</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">Call 0725 894 394</span><span class="mq-item">&#10022;</span>
+    <span class="mq-item">WhatsApp 0718 686 770</span><span class="mq-item">&#10022;</span>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat reveal d1"><span class="stat-icon">&#11088;</span><div class="stat-num">3.9<sup>&#9733;</sup></div><span class="stat-lbl">Google Rating</span></div>
+  <div class="stat reveal d2"><span class="stat-icon">&#128172;</span><div class="stat-num">1,273</div><span class="stat-lbl">Customer Reviews</span></div>
+  <div class="stat reveal d3"><span class="stat-icon">&#128336;</span><div class="stat-num">24<sup>hrs</sup></div><span class="stat-lbl">Always Open</span></div>
+  <div class="stat reveal d4"><span class="stat-icon">&#128176;</span><div class="stat-num">500<sup>Ksh</sup></div><span class="stat-lbl">Max Per Person</span></div>
+</div>
+
+<!-- ═══════ ABOUT ═══════ -->
+<section class="about" id="about">
+  <div class="about-txt reveal-left">
+    <div class="ov">Our Story</div>
+    <h2 class="sec-h2" style="margin-top:16px">A kitchen built on<br><em>love, warmth &amp; craft</em></h2>
+    <p style="margin-top:20px">Nestled on Oginga Odinga Street in the heart of Eldoret, Malava Hotel &amp; Bakery has been serving the community with food that feels like home. From early-morning croissants to midnight comfort meals, our doors are always open.</p>
+    <p>Every dish — from our signature nyama choma to our freshly baked cakes — carries one intention: to make you feel cared for. That's not just a promise; it's a habit built over years of genuine service.</p>
+    <div class="about-feats">
+      <div class="af reveal d1"><div class="af-icon">&#127859;</div><div><h4>Fresh Every Day</h4><p>All meals and baked goods prepared fresh on-site, daily.</p></div></div>
+      <div class="af reveal d2"><div class="af-icon">&#128661;</div><div><h4>Fast Delivery</h4><p>Hot food delivered across Eldoret in under 45 minutes.</p></div></div>
+      <div class="af reveal d3"><div class="af-icon">&#127874;</div><div><h4>Custom Orders</h4><p>Bespoke cakes and catering for events of any size.</p></div></div>
+      <div class="af reveal d4"><div class="af-icon">&#129309;</div><div><h4>Warm Service</h4><p>Staff trained to make every guest feel like family.</p></div></div>
+    </div>
+  </div>
+  <div class="about-vis reveal-right">
+    <img loading="lazy" src="images/img_0.jpg" alt="Malava Hotel Dining Room Interior">
+    <div class="about-vis-badge reveal">
+      <div class="ab-num">24h</div>
+      <span class="ab-lbl">Always Open</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ MENU ═══════ -->
+<section class="sec menu-sec" id="menu">
+  <div class="sec-hdr reveal">
+    <div class="ov" style="justify-content:center">Signature Dishes</div>
+    <h2 class="sec-h2">Crafted with care,<br><em>served with pride</em></h2>
+    <p class="sec-lead">Authentic Kenyan home cooking served fresh all day. From ugali and nyama to fried tilapia — real food, real flavour, really affordable.</p>
+  </div>
+  <div class="menu-filters reveal">
+    <button class="mf-btn on" data-cat="all">All</button>
+    <button class="mf-btn" data-cat="main_course">Main Dishes</button>
+    <button class="mf-btn" data-cat="kenyan_classic">Kenyan Classics</button>
+    <button class="mf-btn" data-cat="fish_dish">Fish</button>
+    <button class="mf-btn" data-cat="breakfast">Breakfast</button>
+    <button class="mf-btn" data-cat="hot_drinks">Hot Drinks</button>
+    <button class="mf-btn" data-cat="snacks_andamp;_drinks">Snacks</button>
+    <button class="mf-btn" data-cat="vegetarian">Vegetarian</button>
+  </div>
+  <div class="menu-grid" id="menuGrid">
+
+        <div class="menu-card reveal d1" data-category="main_course">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_1.jpg" alt="Ugali, Sukuma Wiki &amp; Nyama" loading="lazy">
+            <span class="mc-badge">Chef's Pick</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Main Course</span>
+            <h3>Ugali, Sukuma Wiki &amp; Nyama</h3>
+            <p>Smooth ugali with sautéed sukuma wiki and rich braised beef stew.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 200<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d2" data-category="main_course">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_2.jpg" alt="Rice &amp; Maharage" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Main Course</span>
+            <h3>Rice &amp; Maharage</h3>
+            <p>Fluffy white rice with spiced red kidney bean stew and garden salad.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 150<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d3" data-category="kenyan_classic">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_3.jpg" alt="Chapati &amp; Beans" loading="lazy">
+            <span class="mc-badge">Morning Fav</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Kenyan Classic</span>
+            <h3>Chapati &amp; Beans</h3>
+            <p>Golden layered chapati in hearty bean and vegetable stew.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 120<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d1" data-category="main_course">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_55.jpg" alt="Beef Stew, Chapati &amp; Coleslaw" loading="lazy">
+            <span class="mc-badge">Best Seller</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Main Course</span>
+            <h3>Beef Stew, Chapati &amp; Coleslaw</h3>
+            <p>Slow-cooked beef in deep sauce with flaky chapati and fresh coleslaw.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 250<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d2" data-category="special_dish">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_5.jpg" alt="Rice &amp; Stir-Fry Beef" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Special Dish</span>
+            <h3>Rice &amp; Stir-Fry Beef</h3>
+            <p>Steamed basmati rice with stir-fried beef strips, peppers, onions and carrots.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 280<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d3" data-category="vegetarian">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_6.jpg" alt="Wali, Ndengu &amp; Avocado" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Vegetarian</span>
+            <h3>Wali, Ndengu &amp; Avocado</h3>
+            <p>White rice with spiced green grams stew and fresh sliced avocado.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 180<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d1" data-category="fish_dish">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_57.jpg" alt="Fried Tilapia with Ugali" loading="lazy">
+            <span class="mc-badge">Weekend Special</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Fish Dish</span>
+            <h3>Fried Tilapia with Ugali</h3>
+            <p>Crispy whole fried tilapia with ugali and fresh kachumbari salsa.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 350<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d2" data-category="kenyan_classic">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_8.jpg" alt="Githeri" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Kenyan Classic</span>
+            <h3>Githeri</h3>
+            <p>Traditional boiled maize and beans seasoned with tomatoes and herbs.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 100<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d3" data-category="kikuyu_classic">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_9.jpg" alt="Mukimo" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Kikuyu Classic</span>
+            <h3>Mukimo</h3>
+            <p>Mashed potatoes blended with green peas, beans and maize.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 150<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d1" data-category="main_course">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_10.jpg" alt="Mince Meat &amp; Chapati" loading="lazy">
+            <span class="mc-badge">New Item</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Main Course</span>
+            <h3>Mince Meat &amp; Chapati</h3>
+            <p>Spiced minced beef with peppers and carrots, rolled chapati and fresh salsa.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 220<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d2" data-category="premium_dish">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_54.jpg" alt="Kuku, Ugali &amp; Sukuma" loading="lazy">
+            <span class="mc-badge">Chef's Pick</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Premium Dish</span>
+            <h3>Kuku, Ugali &amp; Sukuma</h3>
+            <p>Slow-braised chicken pieces with smooth ugali and sautéed sukuma wiki.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 400<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d3" data-category="kenyan_classic">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_12.jpg" alt="Ugali &amp; Omena" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Kenyan Classic</span>
+            <h3>Ugali &amp; Omena</h3>
+            <p>Crispy omena sautéed with tomatoes, onion and chilli beside fresh ugali.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 180<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d1" data-category="hot_drinks">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_13.jpg" alt="Kenyan Chai" loading="lazy">
+            <span class="mc-badge">All Day</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Hot Drinks</span>
+            <h3>Kenyan Chai</h3>
+            <p>Hot freshly brewed Kenyan tea — bold, smooth and warming.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 50<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d2" data-category="hot_drinks">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_14.jpg" alt="Coffee &amp; Biscuits" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Hot Drinks</span>
+            <h3>Coffee &amp; Biscuits</h3>
+            <p>Frothy hot coffee with classic Marie biscuits — perfect any time.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 80<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d3" data-category="snacks_and_sides">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_15.jpg" alt="Samosas (6 pcs)" loading="lazy">
+            <span class="mc-badge">Snack</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Snacks &amp; Sides</span>
+            <h3>Samosas (6 pcs)</h3>
+            <p>Crispy golden samosas with spiced meat filling — fried to perfection.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 120<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d1" data-category="whole_bird">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_16.jpg" alt="Kuku Choma (Whole)" loading="lazy">
+            <span class="mc-badge">Premium</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Whole Bird</span>
+            <h3>Kuku Choma (Whole)</h3>
+            <p>Whole chicken marinated in bold spices and slow-roasted until golden.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 500<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d2" data-category="special_cut">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_17.jpg" alt="Chicken Gizzards" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Special Cut</span>
+            <h3>Chicken Gizzards</h3>
+            <p>Tender gizzards slow-cooked in rich spiced brown sauce.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 200<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d3" data-category="cold_drinks">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_18.jpg" alt="Fresh Milk" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Cold Drinks</span>
+            <h3>Fresh Milk</h3>
+            <p>Cold creamy fresh milk — served chilled, perfect with any snack.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 50<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d1" data-category="hot_drinks">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_19.jpg" alt="Black Coffee" loading="lazy">
+            <span class="mc-badge">Kenyan Blend</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Hot Drinks</span>
+            <h3>Black Coffee</h3>
+            <p>Rich steaming Kenyan black coffee brewed from single-origin beans.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 60<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d2" data-category="main_course">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_20.jpg" alt="Chapati &amp; Liver Stew" loading="lazy">
+            <span class="mc-badge">Popular</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Main Course</span>
+            <h3>Chapati &amp; Liver Stew</h3>
+            <p>Tender beef liver in rich herb and tomato sauce with warm chapati.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 200<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d3" data-category="fish_dish">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_57.jpg" alt="Tilapia, Ugali &amp; Kachumbari" loading="lazy">
+            <span class="mc-badge">Weekend Fav</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Fish Dish</span>
+            <h3>Tilapia, Ugali &amp; Kachumbari</h3>
+            <p>Crispy whole fried tilapia with smooth ugali and vibrant kachumbari.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 350<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d1" data-category="special_dish">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_56.jpg" alt="Green Ugali &amp; Beef Stew" loading="lazy">
+            <span class="mc-badge">Special</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Special Dish</span>
+            <h3>Green Ugali &amp; Beef Stew</h3>
+            <p>Vibrant spinach ugali with spiced beef and vegetable stew plus kachumbari.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 250<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d2" data-category="special_dish">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_23.jpg" alt="Green Ugali &amp; Chicken" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Special Dish</span>
+            <h3>Green Ugali &amp; Chicken</h3>
+            <p>Spinach-blended ugali paired with spiced chicken stew and cucumber.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 230<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d3" data-category="snacks_and_drinks">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_24.jpg" alt="Chai &amp; Mandazi" loading="lazy">
+            <span class="mc-badge">Snack Time</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Snacks &amp; Drinks</span>
+            <h3>Chai &amp; Mandazi</h3>
+            <p>Hot milky chai with golden deep-fried mandazi — the classic Kenyan snack.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 80<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d1" data-category="breakfast">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_25.jpg" alt="Egg, Toast, Sausage &amp; Tea" loading="lazy">
+            <span class="mc-badge">Breakfast</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Breakfast</span>
+            <h3>Egg, Toast, Sausage &amp; Tea</h3>
+            <p>Fluffy omelette, toasted bread, grilled sausages and hot tea.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 180<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d2" data-category="nyama_choma">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_53.jpg" alt="Nyama Choma Platter" loading="lazy">
+            <span class="mc-badge">Chef's Pick</span>
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Nyama Choma</span>
+            <h3>Nyama Choma Platter</h3>
+            <p>Grilled nyama choma with ugali, sukuma wiki and fresh kachumbari.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 350<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d3" data-category="kenyan_classic">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_27.jpg" alt="Rice &amp; Omena" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Kenyan Classic</span>
+            <h3>Rice &amp; Omena</h3>
+            <p>Steamed white rice with crispy omena in spiced tomato and herb sauce.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 150<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d1" data-category="snacks_and_drinks">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_28.jpg" alt="Groundnuts &amp; Chai" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Snacks &amp; Drinks</span>
+            <h3>Groundnuts &amp; Chai</h3>
+            <p>Roasted groundnuts (njugu karanga) with hot milky chai.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 60<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal d2" data-category="kenyan_classic">
+          <div class="mc-img">
+            <img loading="lazy" src="images/img_29.jpg" alt="Chapati &amp; Mixed Beans" loading="lazy">
+            
+            <div class="mc-overlay"><span>View Details</span></div>
+          </div>
+          <div class="mc-body">
+            <span class="mc-tag">Kenyan Classic</span>
+            <h3>Chapati &amp; Mixed Beans</h3>
+            <p>Golden chapati in thick mixed bean stew with carrots and courgette.</p>
+            <div class="mc-footer">
+              <div class="mc-price">Ksh 130<span>/serving</span></div>
+              <button class="mc-order" onclick="openBooking()">Order</button>
+            </div>
+          </div>
+        </div>
+    <div class="menu-card reveal d1" data-category="main_course">
+      <div class="mc-img">
+        <img loading="lazy" src="images/img_30.jpg" alt="Spaghetti Bolognese" loading="lazy">
+        <div class="mc-badge">New</div>
+        <div class="mc-overlay"><span>View Details</span></div>
+      </div>
+      <div class="mc-body">
+        <span class="mc-tag">Main Course</span>
+        <h3>Spaghetti Bolognese</h3>
+        <p>Al dente spaghetti topped with rich slow-cooked beef bolognese sauce, finished with grated parmesan and fresh basil.</p>
+        <div class="mc-footer">
+          <div class="mc-price">Ksh 200<span>/serving</span></div>
+          <button class="mc-order" onclick="openBooking()">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal d2" data-category="hot_drinks">
+      <div class="mc-img">
+        <img loading="lazy" src="images/img_31.jpg" alt="Hot Chocolate" loading="lazy">
+        <div class="mc-badge">Indulge</div>
+        <div class="mc-overlay"><span>View Details</span></div>
+      </div>
+      <div class="mc-body">
+        <span class="mc-tag">Hot Drinks</span>
+        <h3>Hot Chocolate</h3>
+        <p>Thick, creamy and deeply rich hot chocolate — made with real cocoa and steamed milk. The ultimate comfort drink.</p>
+        <div class="mc-footer">
+          <div class="mc-price">Ksh 80<span>/cup</span></div>
+          <button class="mc-order" onclick="openBooking()">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal d1" data-category="uji_porridge">
+      <div class="mc-img">
+        <img loading="lazy" src="images/img_32.jpg" alt="Uji (Porridge)" loading="lazy">
+        <div class="mc-badge">Morning</div>
+        <div class="mc-overlay"><span>View Details</span></div>
+      </div>
+      <div class="mc-body">
+        <span class="mc-tag">Breakfast</span>
+        <h3>Uji (Porridge)</h3>
+        <p>Warm, smooth finger millet porridge — the ultimate Kenyan breakfast, nutritious and filling.</p>
+        <div class="mc-footer">
+          <div class="mc-price">Ksh 50<span>/cup</span></div>
+          <button class="mc-order" onclick="openBooking()">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal d2" data-category="wet_fry">
+      <div class="mc-img">
+        <img loading="lazy" src="images/img_33.jpg" alt="Wet Fry Beef & Ugali" loading="lazy">
+        <div class="mc-badge">Popular</div>
+        <div class="mc-overlay"><span>View Details</span></div>
+      </div>
+      <div class="mc-body">
+        <span class="mc-tag">main_course</span>
+        <h3>Wet Fry Beef & Ugali</h3>
+        <p>Juicy beef cubes wet-fried with peppers, onions and garlic served with ugali and fresh kachumbari.</p>
+        <div class="mc-footer">
+          <div class="mc-price">Ksh 280<span>/serving</span></div>
+          <button class="mc-order" onclick="openBooking()">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal d3" data-category="main_course">
+      <div class="mc-img">
+        <img loading="lazy" src="images/img_34.jpg" alt="Kuku Stew, Ugali & Sukuma" loading="lazy">
+        <div class="mc-badge">Chef Pick</div>
+        <div class="mc-overlay"><span>View Details</span></div>
+      </div>
+      <div class="mc-body">
+        <span class="mc-tag">main_course</span>
+        <h3>Kuku Stew, Ugali & Sukuma</h3>
+        <p>Slow-cooked chicken stew in rich sauce plated with smooth ugali and sautéed sukuma wiki.</p>
+        <div class="mc-footer">
+          <div class="mc-price">Ksh 350<span>/serving</span></div>
+          <button class="mc-order" onclick="openBooking()">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal d1" data-category="main_course">
+      <div class="mc-img">
+        <img loading="lazy" src="images/img_35.jpg" alt="Matumbo, Ugali & Sukuma" loading="lazy">
+        <div class="mc-badge">Kenyan Classic</div>
+        <div class="mc-overlay"><span>View Details</span></div>
+      </div>
+      <div class="mc-body">
+        <span class="mc-tag">main_course</span>
+        <h3>Matumbo, Ugali & Sukuma</h3>
+        <p>Tender tripe (matumbo) slow-cooked in a rich tomato and pepper sauce, served with ugali and sukuma wiki.</p>
+        <div class="mc-footer">
+          <div class="mc-price">Ksh 200<span>/serving</span></div>
+          <button class="mc-order" onclick="openBooking()">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal d2" data-category="main_course">
+      <div class="mc-img">
+        <img loading="lazy" src="images/img_36.jpg" alt="Rice & Wet Fry Gizzards" loading="lazy">
+        
+        <div class="mc-overlay"><span>View Details</span></div>
+      </div>
+      <div class="mc-body">
+        <span class="mc-tag">main_course</span>
+        <h3>Rice & Wet Fry Gizzards</h3>
+        <p>Steamed white rice served with spicy wet-fried gizzards in a bold tomato and pepper sauce.</p>
+        <div class="mc-footer">
+          <div class="mc-price">Ksh 220<span>/serving</span></div>
+          <button class="mc-order" onclick="openBooking()">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal d3" data-category="breakfast">
+      <div class="mc-img">
+        <img loading="lazy" src="images/img_37.jpg" alt="Pancakes, Egg & Bacon" loading="lazy">
+        <div class="mc-badge">Breakfast</div>
+        <div class="mc-overlay"><span>View Details</span></div>
+      </div>
+      <div class="mc-body">
+        <span class="mc-tag">Breakfast</span>
+        <h3>Pancakes, Egg & Bacon</h3>
+        <p>Fluffy golden pancakes with a fried egg, crispy bacon and fresh fruit salad — perfect any morning.</p>
+        <div class="mc-footer">
+          <div class="mc-price">Ksh 250<span>/set</span></div>
+          <button class="mc-order" onclick="openBooking()">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal d1" data-category="breakfast">
+      <div class="mc-img">
+        <img loading="lazy" src="images/img_38.jpg" alt="Full Breakfast Platter" loading="lazy">
+        <div class="mc-badge">Premium</div>
+        <div class="mc-overlay"><span>View Details</span></div>
+      </div>
+      <div class="mc-body">
+        <span class="mc-tag">Breakfast</span>
+        <h3>Full Breakfast Platter</h3>
+        <p>Pancakes, scrambled eggs, crispy bacon, toast with butter, fresh fruit salad, jam and a hot drink.</p>
+        <div class="mc-footer">
+          <div class="mc-price">Ksh 350<span>/set</span></div>
+          <button class="mc-order" onclick="openBooking()">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal d2" data-category="breakfast">
+      <div class="mc-img">
+        <img loading="lazy" src="images/img_39.jpg" alt="English Breakfast" loading="lazy">
+        <div class="mc-badge">Breakfast</div>
+        <div class="mc-overlay"><span>View Details</span></div>
+      </div>
+      <div class="mc-body">
+        <span class="mc-tag">Breakfast</span>
+        <h3>English Breakfast</h3>
+        <p>Scrambled eggs, grilled sausages, baked beans, buttered toast, fresh tomato, cucumber and grilled onion.</p>
+        <div class="mc-footer">
+          <div class="mc-price">Ksh 300<span>/set</span></div>
+          <button class="mc-order" onclick="openBooking()">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal d3" data-category="breakfast">
+      <div class="mc-img">
+        <img loading="lazy" src="images/img_40.jpg" alt="Omelette, Toast & Tea Set" loading="lazy">
+        <div class="mc-badge">Morning</div>
+        <div class="mc-overlay"><span>View Details</span></div>
+      </div>
+      <div class="mc-body">
+        <span class="mc-tag">Breakfast</span>
+        <h3>Omelette, Toast & Tea Set</h3>
+        <p>Fluffy veggie omelette, crispy toast, baked beans, grilled sausage and a hot cup of tea.</p>
+        <div class="mc-footer">
+          <div class="mc-price">Ksh 200<span>/set</span></div>
+          <button class="mc-order" onclick="openBooking()">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal d1" data-category="breakfast">
+      <div class="mc-img">
+        <img loading="lazy" src="images/img_41.jpg" alt="Kenyan Breakfast Combo" loading="lazy">
+        <div class="mc-badge">Signature</div>
+        <div class="mc-overlay"><span>View Details</span></div>
+      </div>
+      <div class="mc-body">
+        <span class="mc-tag">Breakfast</span>
+        <h3>Kenyan Breakfast Combo</h3>
+        <p>Chapati, egg omelette, fried sausages, maandazi, plantain and a hot mug of chai — the full Kenyan morning.</p>
+        <div class="mc-footer">
+          <div class="mc-price">Ksh 220<span>/set</span></div>
+          <button class="mc-order" onclick="openBooking()">Order</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div style="text-align:center;margin-top:56px" class="reveal">
+    <button class="btn btn-gold btn-lg" onclick="openBooking()">Reserve Your Table Now</button>
+  </div>
+</section>
+
+<!-- OFFER BANNER -->
+<div class="offer reveal">
+  <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
+    <span class="offer-tag">Limited Offer</span>
+    <div class="offer-txt">Order a <em>Custom Celebration Cake</em> &amp; get complimentary delivery in Eldoret.</div>
+  </div>
+  <div class="offer-r">
+    <a href="https://wa.me/254718686770?text=Hello%20Maggie's%2C%20I'd%20like%20to%20order%20a%20custom%20cake." target="_blank" class="btn btn-sm">Order via WhatsApp</a>
+  </div>
+</div>
+
+
+<!-- ═══════ BAKERY & CAKES ═══════ -->
+<section class="bakery-sec" id="bakery">
+  <div class="sec-hdr reveal" style="text-align:center;max-width:640px;margin:0 auto 72px">
+    <div class="ov ov-light" style="justify-content:center">Malava Bakery</div>
+    <h2 class="sec-h2">Custom cakes baked<br><em>for every occasion</em></h2>
+    <p class="sec-lead">From intimate birthday cakes to grand tiered wedding creations — every cake is handcrafted fresh to order. Place your order 24 hours in advance via WhatsApp or at the counter.</p>
+  </div>
+  <div class="cake-grid">
+
+        <div class="cake-card reveal d1">
+          <div class="cake-img">
+            <img loading="lazy" src="images/img_42.jpg" alt="Chocolate Drip Cake" loading="lazy">
+            <div class="cake-badge">Bestseller</div>
+            <div class="cake-overlay">
+              <a href="https://wa.me/254718686770?text=Hello+Malava+Bakery%2C+I+would+like+to+order+a+Chocolate+Drip+Cake+(Ksh 3,500)" target="_blank" class="cake-order-btn">&#128172; Order on WhatsApp</a>
+            </div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-top">
+              <span class="cake-size">&#127874; 1kg</span>
+            </div>
+            <h3>Chocolate Drip Cake</h3>
+            <p>Rich chocolate layers with ganache drip, chocolate buttercream rosettes and chocolate bar shards on top.</p>
+            <div class="cake-footer">
+              <div class="cake-price">Ksh 3,500<span>from</span></div>
+              <button class="cake-cta" onclick="openBooking()">Custom Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="cake-card reveal d2">
+          <div class="cake-img">
+            <img loading="lazy" src="images/img_43.jpg" alt="Chocolate Birthday Cake" loading="lazy">
+            <div class="cake-badge">Birthday</div>
+            <div class="cake-overlay">
+              <a href="https://wa.me/254718686770?text=Hello+Malava+Bakery%2C+I+would+like+to+order+a+Chocolate+Birthday+Cake+(Ksh 2,800)" target="_blank" class="cake-order-btn">&#128172; Order on WhatsApp</a>
+            </div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-top">
+              <span class="cake-size">&#127874; 1kg</span>
+            </div>
+            <h3>Chocolate Birthday Cake</h3>
+            <p>Dark chocolate cake with hand-piped chocolate rose decorations and elegant drip finish. Perfect for any birthday.</p>
+            <div class="cake-footer">
+              <div class="cake-price">Ksh 2,800<span>from</span></div>
+              <button class="cake-cta" onclick="openBooking()">Custom Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="cake-card reveal d3">
+          <div class="cake-img">
+            <img loading="lazy" src="images/img_44.jpg" alt="Gold & Chocolate Luxury Cake" loading="lazy">
+            <div class="cake-badge">Luxury</div>
+            <div class="cake-overlay">
+              <a href="https://wa.me/254718686770?text=Hello+Malava+Bakery%2C+I+would+like+to+order+a+Gold+&+Chocolate+Luxury+Cake+(Ksh 4,500)" target="_blank" class="cake-order-btn">&#128172; Order on WhatsApp</a>
+            </div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-top">
+              <span class="cake-size">&#127874; 1.5kg</span>
+            </div>
+            <h3>Gold & Chocolate Luxury Cake</h3>
+            <p>Premium dark chocolate cake with gold-leaf roses, gold star sprinkles and candles. A stunning celebration centrepiece.</p>
+            <div class="cake-footer">
+              <div class="cake-price">Ksh 4,500<span>from</span></div>
+              <button class="cake-cta" onclick="openBooking()">Custom Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="cake-card reveal d1">
+          <div class="cake-img">
+            <img loading="lazy" src="images/img_45.jpg" alt="Purple Butterfly Cake" loading="lazy">
+            <div class="cake-badge">Custom</div>
+            <div class="cake-overlay">
+              <a href="https://wa.me/254718686770?text=Hello+Malava+Bakery%2C+I+would+like+to+order+a+Purple+Butterfly+Cake+(Ksh 3,200)" target="_blank" class="cake-order-btn">&#128172; Order on WhatsApp</a>
+            </div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-top">
+              <span class="cake-size">&#127874; 1kg</span>
+            </div>
+            <h3>Purple Butterfly Cake</h3>
+            <p>Elegant half-purple, half-cream fondant cake with butterfly decorations and lavender rose piping border.</p>
+            <div class="cake-footer">
+              <div class="cake-price">Ksh 3,200<span>from</span></div>
+              <button class="cake-cta" onclick="openBooking()">Custom Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="cake-card reveal d2">
+          <div class="cake-img">
+            <img loading="lazy" src="images/img_46.jpg" alt="Pink Rose 2-Tier Cake" loading="lazy">
+            <div class="cake-badge">2-Tier</div>
+            <div class="cake-overlay">
+              <a href="https://wa.me/254718686770?text=Hello+Malava+Bakery%2C+I+would+like+to+order+a+Pink+Rose+2-Tier+Cake+(Ksh 6,500)" target="_blank" class="cake-order-btn">&#128172; Order on WhatsApp</a>
+            </div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-top">
+              <span class="cake-size">&#127874; 2-Tier</span>
+            </div>
+            <h3>Pink Rose 2-Tier Cake</h3>
+            <p>Two-tier pink celebration cake with buttercream roses, hearts, pearls and butterfly toppers.</p>
+            <div class="cake-footer">
+              <div class="cake-price">Ksh 6,500<span>from</span></div>
+              <button class="cake-cta" onclick="openBooking()">Custom Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="cake-card reveal d3">
+          <div class="cake-img">
+            <img loading="lazy" src="images/img_47.jpg" alt="Pink & White 3-Tier Cake" loading="lazy">
+            <div class="cake-badge">Wedding</div>
+            <div class="cake-overlay">
+              <a href="https://wa.me/254718686770?text=Hello+Malava+Bakery%2C+I+would+like+to+order+a+Pink+&+White+3-Tier+Cake+(Ksh 9,500)" target="_blank" class="cake-order-btn">&#128172; Order on WhatsApp</a>
+            </div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-top">
+              <span class="cake-size">&#127874; 3-Tier</span>
+            </div>
+            <h3>Pink & White 3-Tier Cake</h3>
+            <p>Three-tier white fondant cake with pink drip, pink and white rose toppers and silver pearl accents.</p>
+            <div class="cake-footer">
+              <div class="cake-price">Ksh 9,500<span>from</span></div>
+              <button class="cake-cta" onclick="openBooking()">Custom Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="cake-card reveal d1">
+          <div class="cake-img">
+            <img loading="lazy" src="images/img_48.jpg" alt="Pink Rose 3-Tier Cake" loading="lazy">
+            <div class="cake-badge">Wedding</div>
+            <div class="cake-overlay">
+              <a href="https://wa.me/254718686770?text=Hello+Malava+Bakery%2C+I+would+like+to+order+a+Pink+Rose+3-Tier+Cake+(Ksh 9,000)" target="_blank" class="cake-order-btn">&#128172; Order on WhatsApp</a>
+            </div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-top">
+              <span class="cake-size">&#127874; 3-Tier</span>
+            </div>
+            <h3>Pink Rose 3-Tier Cake</h3>
+            <p>Three-tier classic cake with pink rose topper, chocolate drip edges and delicate pink rosette borders.</p>
+            <div class="cake-footer">
+              <div class="cake-price">Ksh 9,000<span>from</span></div>
+              <button class="cake-cta" onclick="openBooking()">Custom Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="cake-card reveal d2">
+          <div class="cake-img">
+            <img loading="lazy" src="images/img_49.jpg" alt="Chocolate 4-Tier Grand Cake" loading="lazy">
+            <div class="cake-badge">Grand</div>
+            <div class="cake-overlay">
+              <a href="https://wa.me/254718686770?text=Hello+Malava+Bakery%2C+I+would+like+to+order+a+Chocolate+4-Tier+Grand+Cake+(Ksh 14,500)" target="_blank" class="cake-order-btn">&#128172; Order on WhatsApp</a>
+            </div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-top">
+              <span class="cake-size">&#127874; 4-Tier</span>
+            </div>
+            <h3>Chocolate 4-Tier Grand Cake</h3>
+            <p>Grand four-tier white and chocolate creation with choco drip, sprinkle bands and swirl borders.</p>
+            <div class="cake-footer">
+              <div class="cake-price">Ksh 14,500<span>from</span></div>
+              <button class="cake-cta" onclick="openBooking()">Custom Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="cake-card reveal d3">
+          <div class="cake-img">
+            <img loading="lazy" src="images/img_50.jpg" alt="Luxury Choco Strawberry Cake" loading="lazy">
+            <div class="cake-badge">Premium</div>
+            <div class="cake-overlay">
+              <a href="https://wa.me/254718686770?text=Hello+Malava+Bakery%2C+I+would+like+to+order+a+Luxury+Choco+Strawberry+Cake+(Ksh 5,500)" target="_blank" class="cake-order-btn">&#128172; Order on WhatsApp</a>
+            </div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-top">
+              <span class="cake-size">&#127874; 2-Tier</span>
+            </div>
+            <h3>Luxury Choco Strawberry Cake</h3>
+            <p>Two-tier chocolate and cream cake topped with strawberries, chocolate truffles, cream roses and chocolate shards.</p>
+            <div class="cake-footer">
+              <div class="cake-price">Ksh 5,500<span>from</span></div>
+              <button class="cake-cta" onclick="openBooking()">Custom Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="cake-card reveal d1">
+          <div class="cake-img">
+            <img loading="lazy" src="images/img_51.jpg" alt="Peach Rose Wedding Cake" loading="lazy">
+            <div class="cake-badge">Wedding</div>
+            <div class="cake-overlay">
+              <a href="https://wa.me/254718686770?text=Hello+Malava+Bakery%2C+I+would+like+to+order+a+Peach+Rose+Wedding+Cake+(Ksh 11,000)" target="_blank" class="cake-order-btn">&#128172; Order on WhatsApp</a>
+            </div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-top">
+              <span class="cake-size">&#127874; 2-Tier</span>
+            </div>
+            <h3>Peach Rose Wedding Cake</h3>
+            <p>Elegant two-tier white fondant cake with peach rose topper, caramel drip, web pattern and piped swag décor.</p>
+            <div class="cake-footer">
+              <div class="cake-price">Ksh 11,000<span>from</span></div>
+              <button class="cake-cta" onclick="openBooking()">Custom Order</button>
+            </div>
+          </div>
+        </div>
+  </div>
+  <div class="cake-note reveal">
+    <p>&#127874; All cakes are <strong>baked fresh to order</strong>. Prices shown are starting from — final price depends on customisation, flavour and tier count.<br>
+    To order, <strong>WhatsApp 0718 686 770</strong> or visit us at Oginga Odinga Street, Eldoret. We recommend ordering at least <strong>24 hours in advance</strong>.</p>
+  </div>
+  <div style="text-align:center;margin-top:44px" class="reveal">
+    <a href="https://wa.me/254718686770?text=Hello+Malava's+Bakery%2C+I+would+like+to+order+a+custom+cake." target="_blank" class="btn btn-gold btn-lg">&#128172; Order Your Custom Cake</a>
+  </div>
+</section>
+
+<!-- ═══════ GALLERY ═══════ -->
+<section class="sec-sm gal-sec" id="gallery">
+  <div class="sec-hdr reveal">
+    <div class="ov" style="justify-content:center">Our Food</div>
+    <h2 class="sec-h2">A feast for<br><em>every occasion</em></h2>
+    <p class="sec-lead">Fresh, colourful, and made with love — every plate that leaves our kitchen looks as good as it tastes.</p>
+  </div>
+  <div class="gal-grid">
+        <div class="gal-item reveal">
+          <img loading="lazy" src="images/img_57.jpg" alt="Fried Tilapia" loading="lazy">
+          <div class="gal-ov"><span>Fried Tilapia</span></div>
+        </div>
+        <div class="gal-item reveal">
+          <img loading="lazy" src="images/img_53.jpg" alt="Nyama Choma Platter" loading="lazy">
+          <div class="gal-ov"><span>Nyama Choma Platter</span></div>
+        </div>
+        <div class="gal-item reveal">
+          <img loading="lazy" src="images/img_54.jpg" alt="Kuku na Ugali" loading="lazy">
+          <div class="gal-ov"><span>Kuku na Ugali</span></div>
+        </div>
+        <div class="gal-item reveal">
+          <img loading="lazy" src="images/img_55.jpg" alt="Beef Stew & Chapati" loading="lazy">
+          <div class="gal-ov"><span>Beef Stew & Chapati</span></div>
+        </div>
+        <div class="gal-item reveal">
+          <img loading="lazy" src="images/img_56.jpg" alt="Green Ugali Special" loading="lazy">
+          <div class="gal-ov"><span>Green Ugali Special</span></div>
+        </div>
+        <div class="gal-item reveal">
+          <img loading="lazy" src="images/img_57.jpg" alt="Tilapia & Kachumbari" loading="lazy">
+          <div class="gal-ov"><span>Tilapia & Kachumbari</span></div>
+        </div>
+
+  </div>
+</section>
+
+<!-- ═══════ TESTIMONIALS ═══════ -->
+<section class="sec testi" id="testimonials">
+  <div class="sec-hdr reveal">
+    <div class="ov" style="justify-content:center">What Our Guests Say</div>
+    <h2 class="sec-h2">Loved across <em>Eldoret</em></h2>
+    <p class="sec-lead">Over 1,273 reviews on Google. Here's what our guests consistently love about Malava.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="tc reveal d1"><div class="tc-q">"</div><div class="tc-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>"Best nyama choma in Eldoret, hands down. The service is warm and the food always arrives hot. I keep returning with family and friends."</blockquote><div class="tc-auth"><div class="tc-av">BK</div><div><span class="tc-name">Brian K.</span><span class="tc-meta">Regular Guest · Eldoret</span></div></div></div>
+    <div class="tc reveal d2"><div class="tc-q">"</div><div class="tc-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>"Malava bakery makes the most incredible cakes — I order for every birthday in my family. The croissants every morning are absolutely perfect."</blockquote><div class="tc-auth"><div class="tc-av">GM</div><div><span class="tc-name">Grace M.</span><span class="tc-meta">Loyal Customer · Eldoret</span></div></div></div>
+    <div class="tc reveal d3"><div class="tc-q">"</div><div class="tc-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div><blockquote>"Open at any hour — that alone makes this place special. After a long night shift there's nowhere else I'd go. Always affordable and consistent."</blockquote><div class="tc-auth"><div class="tc-av">JO</div><div><span class="tc-name">James O.</span><span class="tc-meta">Verified Review · Google</span></div></div></div>
+  </div>
+</section>
+
+<!-- ═══════ BOOKING MODAL ═══════ -->
+<div class="modal-backdrop" id="bookingModal">
+  <div class="modal">
+    <div class="modal-header">
+      <button class="modal-close" onclick="closeBooking()">&#x00D7;</button>
+      <h2>Make a Reservation</h2>
+      <p>Book your table or place an order — we'll confirm via call or WhatsApp.</p>
+    </div>
+    <div class="modal-body">
+      <div class="modal-tabs">
+        <button class="tab-btn on" data-tab="dine">&#127869; Dine-In</button>
+        <button class="tab-btn" data-tab="order">&#128230; Takeaway / Delivery</button>
+        <button class="tab-btn" data-tab="cake">&#127874; Custom Cake</button>
+      </div>
+
+      <!-- DINE-IN TAB -->
+      <div class="tab-content on" id="tab-dine">
+        <div class="form-row">
+          <div class="fg"><label>Full Name</label><input type="text" id="r-name" placeholder="Your full name"></div>
+          <div class="fg"><label>Phone Number</label><input type="tel" id="r-phone" placeholder="+254 700 000 000"></div>
+        </div>
+        <div class="form-row">
+          <div class="fg"><label>Date</label><input type="date" id="r-date"></div>
+          <div class="fg"><label>Time</label>
+            <select id="r-time">
+              <option value="" disabled selected>Select time</option>
+              <option>6:00 AM</option><option>7:00 AM</option><option>8:00 AM</option>
+              <option>9:00 AM</option><option>10:00 AM</option><option>11:00 AM</option>
+              <option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option>
+              <option>3:00 PM</option><option>4:00 PM</option><option>5:00 PM</option>
+              <option>6:00 PM</option><option>7:00 PM</option><option>8:00 PM</option>
+              <option>9:00 PM</option><option>10:00 PM</option><option>11:00 PM</option>
+              <option>12:00 AM (Midnight)</option><option>Any Time (24hrs)</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg">
+          <label>Number of Guests</label>
+          <select id="r-guests">
+            <option value="" disabled selected>Select guests</option>
+            <option>1 Guest</option><option>2 Guests</option><option>3 Guests</option>
+            <option>4 Guests</option><option>5 Guests</option><option>6 Guests</option>
+            <option>7-10 Guests</option><option>11-20 Guests</option><option>20+ Guests (Group)</option>
+          </select>
+        </div>
+        <div class="fg"><label>Special Requests</label><textarea placeholder="Dietary requirements, occasion, seating preference..."></textarea></div>
+      </div>
+
+      <!-- TAKEAWAY/DELIVERY TAB -->
+      <div class="tab-content" id="tab-order">
+        <div class="form-row">
+          <div class="fg"><label>Full Name</label><input type="text" placeholder="Your name"></div>
+          <div class="fg"><label>Phone Number</label><input type="tel" placeholder="+254 700 000 000"></div>
+        </div>
+        <div class="fg">
+          <label>Service Type</label>
+          <select>
+            <option disabled selected>Select service</option>
+            <option>Takeaway</option><option>Delivery</option>
+          </select>
+        </div>
+        <div class="fg"><label>Delivery Address (if delivery)</label><input type="text" placeholder="Street, estate, landmark..."></div>
+        <div class="fg"><label>Your Order</label><textarea placeholder="List the dishes you'd like to order..."></textarea></div>
+      </div>
+
+      <!-- CUSTOM CAKE TAB -->
+      <div class="tab-content" id="tab-cake">
+        <div class="form-row">
+          <div class="fg"><label>Full Name</label><input type="text" placeholder="Your name"></div>
+          <div class="fg"><label>Phone Number</label><input type="tel" placeholder="+254 700 000 000"></div>
+        </div>
+        <div class="form-row">
+          <div class="fg"><label>Collection / Delivery Date</label><input type="date"></div>
+          <div class="fg"><label>Cake Size / Tier</label>
+            <select>
+              <option disabled selected>Select size</option>
+              <option>Small (1kg)</option><option>Medium (2kg)</option><option>Large (3kg)</option>
+              <option>Extra Large (4kg+)</option><option>Tiered (2-3 layers)</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg"><label>Cake Details &amp; Message</label><textarea placeholder="Flavour, design, inscription, theme, special decorations..."></textarea></div>
+      </div>
+    </div>
+
+    <!-- PAYMENT OPTIONS -->
+    <div class="modal-body" style="padding-top:0">
+      <div class="fg" style="margin-bottom:12px"><label>Payment Method</label></div>
+      <div class="pay-opts">
+        <div class="pay-opt sel" id="pay-mpesa" onclick="selectPay('mpesa')">
+          <div class="pay-opt-icon">&#128241;</div>
+          <div><h5>M-Pesa</h5><p>Pay via Safaricom M-Pesa</p></div>
+        </div>
+        <div class="pay-opt" id="pay-arrival" onclick="selectPay('arrival')">
+          <div class="pay-opt-icon">&#127974;</div>
+          <div><h5>Pay on Arrival</h5><p>Pay cash when you arrive</p></div>
+        </div>
+      </div>
+      <div class="mpesa-field show fg" id="mpesa-num">
+        <label>M-Pesa Number</label>
+        <input type="tel" placeholder="e.g. 0718 686 770 (send to this number)">
+        <p style="font-size:.7rem;color:var(--text-light);margin-top:6px;font-family:'Poppins',sans-serif;font-weight:300">&#9432; Send to Paybill / Till: <strong style="color:var(--brown-hotel)">0718686770</strong> &nbsp;·&nbsp; Our team will confirm your booking.</p>
+      </div>
+    </div>
+
+    <div class="modal-footer">
+      <div class="conf-msg" id="confMsg">
+        <h4>&#9989; Reservation Confirmed!</h4>
+        <p>Thank you! We'll call or WhatsApp you on <strong id="conf-phone"></strong> to confirm. See you at Malava!</p>
+      </div>
+      <button class="btn btn-gold" style="width:100%;border-radius:50px" onclick="submitBooking()">Confirm Reservation</button>
+      <a id="wa-book-btn" href="#" target="_blank" class="btn btn-wa" style="width:100%;border-radius:50px;justify-content:center">
+        <span style="font-size:1.1rem">&#128172;</span> Book via WhatsApp Instead
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════ HOURS ═══════ -->
+<section class="hrs" id="hours">
+  <div class="hl reveal-left">
+    <div class="ov">Visiting Us</div>
+    <h2>We never<br><em>close our doors.</em></h2>
+    <div class="on-badge">Open Right Now</div>
+    <table class="hrs-table">
+      <tr><td>Monday</td><td>Open 24 Hours</td></tr>
+      <tr><td>Tuesday</td><td>Open 24 Hours</td></tr>
+      <tr><td>Wednesday</td><td>Open 24 Hours</td></tr>
+      <tr><td>Thursday</td><td>Open 24 Hours</td></tr>
+      <tr><td>Friday</td><td>Open 24 Hours</td></tr>
+      <tr><td>Saturday</td><td>Open 24 Hours</td></tr>
+      <tr><td>Sunday</td><td>Open 24 Hours</td></tr>
+    </table>
+  </div>
+  <div class="hr-r reveal-right">
+    <div class="ov">How We Serve You</div>
+    <h3>Every way you<br><em>prefer to eat.</em></h3>
+    <div class="svc-list">
+      <div class="svc-row"><span class="svc-icon">&#127869;</span><div><h4>Dine-In</h4><p>Comfortable seating in our warm dining room — open any hour.</p></div></div>
+      <div class="svc-row"><span class="svc-icon">&#128230;</span><div><h4>Takeaway</h4><p>Order at the counter, freshly packed and ready in minutes.</p></div></div>
+      <div class="svc-row"><span class="svc-icon">&#128661;</span><div><h4>Delivery</h4><p>Hot food delivered across Eldoret — fast and fresh.</p></div></div>
+      <div class="svc-row"><span class="svc-icon">&#127874;</span><div><h4>Custom Cake Orders</h4><p>Pre-order a custom cake for any occasion, any size.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ LOCATION ═══════ -->
+<section class="location-sec" id="location">
+  <div class="loc-txt reveal-left">
+    <div class="ov ov-light">Find Us</div>
+    <h2>Come visit us on<br><em>Oginga Odinga Street</em></h2>
+    <div class="loc-detail"><div class="loc-icon">&#128205;</div><div><span class="loc-label">Address</span><span class="loc-val">G78G+68W, Oginga Odinga Street<br>Eldoret, Kenya</span></div></div>
+    <div class="loc-detail"><div class="loc-icon">&#128222;</div><div><span class="loc-label">Phone</span><span class="loc-val"><a href="tel:0725894394">0725 894 394</a></span></div></div>
+    <div class="loc-detail"><div class="loc-icon">&#128172;</div><div><span class="loc-label">WhatsApp Reservations</span><span class="loc-val"><a href="https://wa.me/254718686770" target="_blank">0718 686 770</a></span></div></div>
+    <div class="loc-detail"><div class="loc-icon">&#128336;</div><div><span class="loc-label">Opening Hours</span><span class="loc-val">Open 24 Hours · 7 Days a Week</span></div></div>
+    <div class="loc-detail"><div class="loc-icon">&#128176;</div><div><span class="loc-label">Price Range</span><span class="loc-val">Ksh 50 – 500 per person</span></div></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:36px">
+      <a href="https://wa.me/254718686770?text=Hello%20Maggie's%20Hotel%20%26%20Bakery%2C%20I%20would%20like%20to%20make%20a%20reservation." target="_blank" class="btn btn-wa">&#128172; WhatsApp Us</a>
+      <a href="tel:0725894394" class="btn btn-outline-w">&#128222; Call Now</a>
+    </div>
+  </div>
+  <div class="loc-map reveal-right">
+    <div class="loc-map-inner">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.8069!2d35.2699!3d0.5204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x178100f3e9c7b3e5%3A0x1a2b3c4d5e6f7890!2sOginga%20Odinga%20Street%2C%20Eldoret!5e0!3m2!1sen!2ske!4v1699000000000!5m2!1sen!2ske"
+        allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Malava Location">
+      </iframe>
+    </div>
+    <div class="loc-map-overlay"></div>
+  </div>
+</section>
+
+<!-- ═══════ FOOTER ═══════ -->
+<footer class="ft">
+  <div class="ft-top">
+    <div>
+      <div class="ft-brand">Malava Hotel &amp; Bakery</div>
+      <span class="ft-tagline">Eldoret, Kenya &nbsp;·&nbsp; Open 24 Hours</span>
+      <p class="ft-about">Eldoret's most trusted restaurant and bakery — serving the community with warmth, quality and care every hour of every day.</p>
+      <div style="display:flex;gap:10px;margin-top:24px">
+        <a href="https://wa.me/254718686770" target="_blank" class="btn btn-wa btn-sm">&#128172; WhatsApp</a>
+        <a href="tel:0725894394" class="btn btn-sm btn-outline-w" style="border-color:rgba(245,239,230,.25);color:rgba(245,239,230,.6)">&#128222; Call</a>
+      </div>
+    </div>
+    <div class="ft-col"><h5>Navigate</h5><ul>
+      <li><a href="#about">About Us</a></li><li><a href="#menu">Our Menu</a></li>
+      <li><a href="#bakery">Bakery</a></li>
+    <li><a href="#gallery">Gallery</a></li><li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#hours">Opening Hours</a></li><li><a href="#location">Location</a></li>
+    </ul></div>
+    <div class="ft-col"><h5>Services</h5><ul>
+      <li><a href="#" onclick="openBooking()">Dine-In Reservation</a></li>
+      <li><a href="#" onclick="openBooking()">Takeaway Order</a></li>
+      <li><a href="#" onclick="openBooking()">Delivery</a></li>
+      <li><a href="#" onclick="openBooking()">Custom Cakes</a></li>
+      <li><a href="#" onclick="openBooking()">Corporate Catering</a></li>
+      <li><a href="#" onclick="openBooking()">Event Orders</a></li>
+    </ul></div>
+    <div class="ft-col"><h5>Contact</h5>
+      <div class="ft-contact-item"><span class="ft-ci">&#128205;</span><span class="ft-cv">G78G+68W, Oginga Odinga Street, Eldoret, Kenya</span></div>
+      <div class="ft-contact-item"><span class="ft-ci">&#128222;</span><span class="ft-cv"><a href="tel:0725894394">0725 894 394</a></span></div>
+      <div class="ft-contact-item"><span class="ft-ci">&#128172;</span><span class="ft-cv"><a href="https://wa.me/254718686770" target="_blank">0718 686 770</a></span></div>
+      <div class="ft-contact-item"><span class="ft-ci">&#128336;</span><span class="ft-cv">Open 24 Hours · 7 Days</span></div>
+      <div class="ft-contact-item"><span class="ft-ci">&#128176;</span><span class="ft-cv">Ksh 50 – 500 per person</span></div>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p class="ft-copy">&copy; 2025 Malava Hotel and Bakery &nbsp;&middot;&nbsp; All Rights Reserved &nbsp;&middot;&nbsp; Eldoret, Kenya</p>
+    <div class="ft-links">
+      <a href="#about">About</a><a href="#menu">Menu</a>
+      <a href="#" onclick="openBooking()">Reserve</a><a href="tel:0725894394">Call Us</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
